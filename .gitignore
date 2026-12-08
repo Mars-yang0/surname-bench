@@ -1,0 +1,22 @@
+# Python and editors
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Local datasets, generated experiments, and model weights
+/data/raw/
+/data/processed/
+/runs/
+*.pt
+*.pth
+*.ckpt
+
+*.joblib
