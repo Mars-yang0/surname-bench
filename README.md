@@ -33,6 +33,8 @@ python -m name_classification run
 
 已有原始数据时跳过 `download`。已有同名划分目录或训练输出时，请使用新的目录，程序会保护已有结果。运行短流程可以用 `python -m name_classification run --epochs 1 --seeds 42 --output runs/smoke`。短流程用于验证程序，正式对照使用默认的三个种子与训练轮数。
 
+如果移动项目或重命名项目根目录，请在新目录下重新创建 `.venv` 并安装依赖。激活脚本和部分命令会记录虚拟环境的绝对路径。
+
 ## 使用训练好的模型
 
 ```bash

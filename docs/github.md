@@ -5,7 +5,7 @@
 3. 将下面的远程地址替换成自己的仓库地址，再推送本地分支。
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/name-origin-classification.git
+git remote add origin https://github.com/YOUR_USERNAME/name-classification.git
 git remote -v
 git push -u origin main
 ```
