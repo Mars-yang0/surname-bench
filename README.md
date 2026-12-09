@@ -43,4 +43,4 @@ Use `--model rnn` or `--model gru` to switch models, and `--run` to load a diffe
 
 如果你挪过项目目录，在新目录重建 `.venv`，然后重新安装依赖。虚拟环境的激活脚本会记录原路径。
 
-[实验设置](docs/experiments.md) · [数据来源](data/README.md) · [课程报告](docs/report.md) · [打印版 PDF](output/pdf/name-classification-report.pdf) · [GitHub 发布步骤](docs/github.md) · [MIT 许可证](LICENSE)
+[实验设置](docs/experiments.md) · [课程报告](docs/report.md) · [打印版 PDF](output/pdf/name-classification-report.pdf) · [MIT 许可证](LICENSE)
